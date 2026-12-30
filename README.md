@@ -99,6 +99,10 @@ pyinstaller p3autoroute.spec
 
 ## Tests
 
+See the [maintainer notes](docs/maintainer-notes.md) for test isolation,
+web preview checks, release packaging and the evidence behind the price,
+route and live-view models.
+
 ```bash
 python tests/test_roundtrip.py   # compressor + .rou serialization (round-trip)
 python tests/test_server.py      # API + generators + settings
